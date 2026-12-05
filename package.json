@@ -1,3 +1,4 @@
+
 {
   "name": "playwright-1",
   "version": "1.0.0",
@@ -8,9 +9,8 @@
     "generate:reports": "npx allure generate ./allure-results --clean",
     "open:reports": "npx allure open ./allure-report/",
     "pretest": "npm run clean:reports",
-    "posttest": "npm run generate:reports && npm run open:reports",
-    "script:to:run": "npx playwright test pom",
-    "test": "npm run script:to:run || npm run posttest"
+    "test": "npm run script:to:run",
+    "script:to:run": "npx playwright test pom"
   },
   "keywords": [],
   "author": "",
